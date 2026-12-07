@@ -4,7 +4,7 @@ Version 1.1
 
 ## Plain JavaScript
 
-Load `jquery.shadowtext.js`, then call
+Load `shadowtext.js`, then call
 `const effect = shadowtext(element, {distance: 20})`. Use
 `effect.option(name, value)` to change options and `effect.destroy()` to
 remove the effect. The standalone easing option accepts a function that
@@ -12,6 +12,9 @@ maps a fraction from zero to one, or the name `linear` or `swing`.
 
 Load jQuery UI before the script to keep `$(element).shadowtext(options)`
 and named jQuery easings. CSS lengths can also use the optional px plugin.
+
+Existing pages can load `jquery.shadowtext.js` as a regular script tag. Keep
+`shadowtext.js` beside it. Use `shadowtext.js` directly for async or defer loading.
 
 Copyright (c) 2011-2015 Martijn W. van der Lee
 Licensed under the MIT.
